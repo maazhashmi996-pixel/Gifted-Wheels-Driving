@@ -3,7 +3,7 @@ const images = [
     'assets/A.jpeg',
     'assets/B.jpeg',
     'assets/C.jpeg',
-    'wordpress-923188_1280.jpeg'
+    'assets/D.jpeg'
 ];
 let currentIndex = 0;
 
@@ -77,26 +77,18 @@ window.addEventListener("scroll", () => {
 
 
 //Contact Form
+(function () {
+    emailjs.init("dJy5lcU5bQFdS0xEb"); // 🔑 Your Public Key
+})();
 
-document.getElementById('contactForm').addEventListener('submit', function (e) {
-    e.preventDefault();
+document.getElementById("contactForm").addEventListener("submit", function (event) {
+    event.preventDefault();
 
-    const name = encodeURIComponent(document.getElementById('name').value.trim());
-    const email = encodeURIComponent(document.getElementById('email').value.trim());
-    const location = encodeURIComponent(document.getElementById('location').value.trim());
-    const phone = encodeURIComponent(document.getElementById('phone').value.trim());
-    const message = encodeURIComponent(document.getElementById('message').value.trim());
-
-    if (!name || !email || !location || !phone || !message) {
-        alert('Please fill all fields.');
-        return;
-    }
-
-    // Compose WhatsApp message
-    const fullMessage = `Name: ${name}%0AEmail: ${email}%0ALocation: ${location}%0APhone: ${phone}%0AMessage: ${message}`;
-
-    const yourWhatsAppNumber = "12144941949";  // **Change this** to your number (country code + number, no + sign)
-    const whatsappLink = `https://wa.me/${yourWhatsAppNumber}?text=${fullMessage}`;
-
-    window.open(whatsappLink, '_blank');
+    // Send form data using EmailJS
+    emailjs.sendForm("service_nu2j1lj", "template_np72a7t", this)
+        .then(function () {
+            alert("✅ Message sent successfully! Check your Gmail inbox.");
+        }, function (error) {
+            alert("❌ Failed to send message. Please try again.\nError: " + JSON.stringify(error));
+        });
 });

@@ -49,9 +49,8 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
 }
 
-.logo img {
-    height: 80px;
-    width: 350px;
+.logo h2 {
+    font-size: 30px;
 }
 
 .nav-opt {
@@ -218,7 +217,7 @@ body {
         justify-content: center;
     }
 
-    .logo img {
+    .logo h2 {
         font-size: 22px;
         flex: 1 1 100%;
         text-align: center;
@@ -544,7 +543,7 @@ body {
 }
 
 .about-image img {
-    width: 70%;
+    width: 120%;
     height: auto;
     max-width: 400px;
     border-radius: 20px;

@@ -316,7 +316,7 @@ body {
 }
 
 .service-card {
-    background: linear-gradient(145deg, rgba(31, 25, 80, 0.12), rgba(255, 255, 255, 0.05));
+    background: linear-gradient(145deg, rgba(19, 13, 67, 0.839), rgba(20, 10, 61, 0.75));
     border-radius: 25px;
     padding: 50px 30px 40px;
     width: 360px;
@@ -372,14 +372,14 @@ body {
     font-size: 1.8rem;
     font-weight: 800;
     letter-spacing: 0.06em;
-    color: #080707;
+    color: #ffffff;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
 }
 
 .service-card p {
     font-size: 1.05rem;
     font-weight: 400;
-    color: #030303;
+    color: #f9f9f9;
     line-height: 1.6;
     letter-spacing: 0.03em;
     user-select: none;
@@ -389,9 +389,9 @@ body {
     display: inline-block;
     margin-top: 12px;
     padding: 12px 26px;
-    background: linear-gradient(135deg, #9b9a9a, #929191);
+    background: linear-gradient(135deg, #fffdfd, #ffffff);
     /* Navy gradient */
-    color: #121111;
+    color: #0a0a0a;
     text-decoration: none;
     border: none;
     border-radius: 8px;
@@ -405,9 +405,9 @@ body {
 }
 
 .more-info-btn:hover {
-    background: linear-gradient(135deg, #002b80, #001a33);
+    background: linear-gradient(135deg, #100442, #05053b);
     color: #fff;
-    box-shadow: 0 0 15px 3px rgba(255, 0, 0, 0.6);
+    box-shadow: 0 0 15px 3px rgba(9, 9, 9, 0.6);
     /* Red glow effect */
     transform: translateY(-3px) scale(1.05);
 }
@@ -481,12 +481,28 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 100px 40px;
+    padding: 80px 20px;
+    /* kam padding mobile ke liye */
     background: linear-gradient(135deg, #b9b9bc, #a1a0a0);
-    color: #fff;
+    color: #000;
     font-family: 'Poppins', sans-serif;
-    position: relative;
-    overflow: hidden;
+    text-align: center;
+    overflow-x: hidden;
+    /* fix overflow horizontally */
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+#about .content {
+    max-width: 900px;
+    width: 100%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    word-wrap: break-word;
+    /* ensure long words wrap properly */
+    overflow-wrap: break-word;
 }
 
 /* Wrapper Box */
@@ -508,6 +524,7 @@ body {
     transition: all 1s ease;
     margin: auto;
     overflow: hidden;
+    box-sizing: border-box;
 }
 
 /* Fade-in Animation on Scroll */
@@ -551,6 +568,7 @@ body {
     flex-direction: column;
     justify-content: center;
     text-align: center;
+    overflow-x: hidden;
 }
 
 .about-text h2 {
@@ -567,6 +585,11 @@ body {
     color: #060505;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
     margin-bottom: 25px;
+
+    /* ✅ Fixes for text responsiveness */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
 }
 
 /* Button */
@@ -608,7 +631,7 @@ body {
     }
 
     .about-text {
-        padding: 0;
+        padding: 0 15px;
     }
 
     .about-text h2 {
@@ -625,20 +648,30 @@ body {
 }
 
 /* Mobile Devices */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     #about {
-        padding: 60px 20px;
+        padding: 60px 15px;
+    }
+
+    #about .content {
+        font-size: 16px;
+        padding: 15px;
     }
 
     .about-wrapper {
         padding: 25px;
         gap: 30px;
+        box-sizing: border-box;
     }
 
     .about-image img {
         width: 100%;
         height: auto;
         max-width: 300px;
+    }
+
+    .about-text {
+        padding: 0 10px;
     }
 
     .about-text h2 {
@@ -648,6 +681,9 @@ body {
     .about-text p {
         font-size: 1rem;
         line-height: 1.6;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        white-space: normal;
     }
 
     .read-more-btn a {
@@ -657,7 +693,12 @@ body {
 }
 
 /* Extra Small Phones */
-@media (max-width: 400px) {
+@media (max-width: 480px) {
+
+    #about .content {
+        font-size: 14px;
+    }
+
     .about-text h2 {
         font-size: 1.7rem;
     }
@@ -670,6 +711,7 @@ body {
         max-width: 260px;
     }
 }
+
 
 /*Contact Form*/
 /*Contact Form*/

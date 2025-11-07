@@ -292,12 +292,28 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 100px 40px;
+    padding: 80px 20px;
+    /* kam padding mobile ke liye */
     background: linear-gradient(135deg, #b9b9bc, #a1a0a0);
-    color: #fff;
+    color: #000;
     font-family: 'Poppins', sans-serif;
-    position: relative;
-    overflow: hidden;
+    text-align: center;
+    overflow-x: hidden;
+    /* fix overflow horizontally */
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+#about .content {
+    max-width: 900px;
+    width: 100%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    word-wrap: break-word;
+    /* ensure long words wrap properly */
+    overflow-wrap: break-word;
 }
 
 /* Wrapper Box */
@@ -436,9 +452,14 @@ body {
 }
 
 /* Mobile Devices */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     #about {
-        padding: 60px 20px;
+        padding: 60px 15px;
+    }
+
+    #about .content {
+        font-size: 16px;
+        padding: 15px;
     }
 
     .about-wrapper {
@@ -468,7 +489,11 @@ body {
 }
 
 /* Extra Small Phones */
-@media (max-width: 400px) {
+@media (max-width: 480px) {
+    #about .content {
+        font-size: 14px;
+    }
+
     .about-text h2 {
         font-size: 1.7rem;
     }

@@ -658,19 +658,31 @@ body {
     }
 
     .about-wrapper {
-        padding: 25px;
-        gap: 30px;
-        box-sizing: border-box;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 
     .about-image img {
         width: 100%;
-        height: auto;
-        max-width: 300px;
+        max-width: 280px;
+        /* perfect size */
+        margin: 0 auto;
+        /* center image */
+        display: block;
     }
 
     .about-text {
-        padding: 0 10px;
+        text-align: center !important;
+        width: 100%;
     }
 
     .about-text h2 {
@@ -711,6 +723,80 @@ body {
     }
 }
 
+.contact-section {
+    width: 100%;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #0F2027, #581550, #521a41);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-glass {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.12);
+    padding: 50px 70px;
+    border-radius: 25px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.contact-glass h4 {
+    color: #fff;
+    font-size: 30px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.contact-number {
+    font-size: 42px;
+    font-weight: 700;
+    color: #00f5d4;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-number:hover {
+    color: #79ffe8;
+    text-shadow: 0 0 10px rgba(0, 255, 200, 0.6);
+}
+
+.contact-tagline {
+    color: #eee;
+    font-size: 16px;
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-glass {
+        padding: 35px 40px;
+    }
+
+    .contact-number {
+        font-size: 32px;
+    }
+
+    .contact-glass h4 {
+        font-size: 24px;
+    }
+}
 
 /*Contact Form*/
 /*Contact Form*/

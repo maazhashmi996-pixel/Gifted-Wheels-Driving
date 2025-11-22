@@ -1,9 +1,10 @@
 const grandFther = document.getElementById('grand-fther');
 const images = [
-    'assets/A.jpeg',
+
     'assets/B.jpeg',
     'assets/C.jpeg',
-    'assets/D.jpeg'
+    'assets/A.jpeg',
+    'assets/D.jpeg',
 ];
 let currentIndex = 0;
 

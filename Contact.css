@@ -48,9 +48,8 @@ body {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
 }
 
-.logo img {
-    height: 80px;
-    width: 350px;
+.logo h2 {
+    font-size: 30px;
 }
 
 .nav-opt {
